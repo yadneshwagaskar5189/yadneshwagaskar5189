@@ -6,7 +6,7 @@
 <a href="https://institute-copilot.onrender.com"><img src="./assets/page/04-institute-copilot-demo.jpg" width="100%" align="top" alt="Open the live demo"></a>
 <a href="https://github.com/yadneshwagaskar5189/Multimodal-Construction-Intelligence-Platform"><img src="./assets/page/05-construction.jpg" width="100%" align="top" alt="Construction Intelligence Platform. Upload a site photo or a project brief and get structured safety, crack-analysis, planning and valuation reports. Built with React, FastAPI, Google Gemini, Pydantic."></a>
 <a href="https://github.com/yadneshwagaskar5189/CEP-Project-"><img src="./assets/page/06-arogya-disha.jpg" width="100%" align="top" alt="Arogya Disha. Helps people find government health schemes and hospitals in Pune district, with a machine-learning symptom checker that puts urgency first. Community engagement project, built with Priyanshu Prakhar. Built with Django, Random Forest, Tesseract OCR."></a>
-<img src="./assets/page/07-photobot.jpg" width="100%" align="top" alt="PhotoBot (in progress). A portable robot that takes group photos on its own, so nobody has to step out of the picture. It detects faces, turns the camera with servo motors and adjusts the zoom. Built with Python, OpenCV.">
+<img src="./assets/page/07-photobot.jpg" width="100%" align="top" alt="PhotoBot (in progress). Takes group photos on its own, so nobody has to step out of the picture. It detects faces, zooms in and takes the photo. The motors that turn the camera are simulated in software for now. Built with Python, OpenCV.">
 <a href="https://github.com/yadneshwagaskar5189/Mini-Project-Python-Language"><img src="./assets/page/08-tank-stars.jpg" width="100%" align="top" alt="Tank Stars. A two-player artillery game with destructible terrain and wind. Built with Python, Pygame."></a>
 <img src="./assets/page/09-more.jpg" width="100%" align="top" alt="Interview IQ. Analyses interview recordings and suggests what to improve. Built in 24 hours by a team of 5. Built with FastAPI, Whisper, Llama 3.3.">
 <img src="./assets/page/10-tech.jpg" width="100%" align="top" alt="Tech I use: Python, Django, FastAPI, React, OpenCV, C, Git.">
@@ -45,7 +45,7 @@ Community engagement project, built with [Priyanshu Prakhar](https://github.com/
 **Django · Random Forest · Tesseract OCR**
 
 ### PhotoBot (in progress)
-A portable robot that takes group photos on its own, so nobody has to step out of the picture. It detects faces, turns the camera with servo motors and adjusts the zoom. Team project with a published paper (see [Research](#research)).  
+Takes group photos on its own, so nobody has to step out of the picture. It detects faces, zooms in and takes the photo. The motors that turn the camera are simulated in software for now. Team project with a published paper (see [Research](#research)).  
 **Python · OpenCV**
 
 ### More projects
